@@ -3,8 +3,10 @@
 
 # Update submodule
 ```cd HDASApp
-git submodule update --init --remote```
+git submodule update --init --remote
+```
 
 # Build
 ```cd HDASApp
-./build.sh```
+./build.sh
+```
