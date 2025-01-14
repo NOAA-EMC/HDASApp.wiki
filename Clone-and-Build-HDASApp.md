@@ -4,11 +4,13 @@ Checkout the HDASApp
 
 # Update submodule
 The HDASApp includes many JEDI components through submodules. As each of the JEDI components evolves fast, the HDASApp may not point ot the latest commit hash. Thus it is recommend to update the submodule before after clone the HDASApp. 
-```cd HDASApp
+```
+cd HDASApp
 git submodule update --init --remote
 ```
 
 # Build
-```cd HDASApp
+```
+cd HDASApp
 ./build.sh
 ```
