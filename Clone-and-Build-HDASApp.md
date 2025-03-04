@@ -15,3 +15,4 @@ git submodule update --init --remote
 cd HDASApp
 ./build.sh
 ```
+Run `./build.sh -h` to learn more about command line options supported by build.sh
