@@ -1,5 +1,6 @@
 # Clone
 Checkout the HDASApp
+
 ```git clone --recurse-submodules https://github.com/NOAA-EMC/HDASApp.git```
 
 # Update submodule
